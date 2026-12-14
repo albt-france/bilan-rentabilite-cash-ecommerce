@@ -1,5 +1,7 @@
 # Bilan rentabilité & cash : exemple pour cabinets comptables
 
+## [→ Voir l'étude de cas en ligne](https://albt-france.github.io/bilan-rentabilite-cash-ecommerce/)
+
 Exemple **fictif** de la mission « Bilan cash » vendue en marque blanche à un cabinet comptable (Pennylane, Cegid, ACD…), pour un client e-commerce.
 La boutique « Brume & Lin », le « cabinet Horizon » et leurs fournisseurs n'existent pas. Les données sont simulées, mais les calculs sont réels.
 
