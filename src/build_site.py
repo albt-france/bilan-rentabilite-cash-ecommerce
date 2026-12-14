@@ -388,7 +388,7 @@ def page():
 <h2>Ce que ça demande au cabinet</h2>
 <div class="trois">
 <div class="kpi"><b>≈ 1&nbsp;h</b><span>de votre temps : choisir le client, m'envoyer 6 exports (votre logiciel comptable : Pennylane, Cegid, ACD…, plus Shopify et la pub), présenter le Bilan</span></div>
-<div class="kpi"><b>590–990&nbsp;€</b><span>HT, facturés par vous à votre client (repère)</span></div>
+<div class="kpi"><b>590 - 990&nbsp;€</b><span>HT, facturés par vous à votre client (repère)</span></div>
 <div class="kpi"><b>10 jours</b><span>sans accès à vos outils, sous accord de confidentialité</span></div>
 </div>
 <p class="petit gris">Je ne fais ni tenue comptable, ni conseil fiscal ou juridique : je travaille pour le cabinet, pas à côté de lui.</p>
